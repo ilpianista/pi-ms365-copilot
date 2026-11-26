@@ -37,8 +37,6 @@ Select a tone using Pi's `/model` picker. All IDs below use the `ms365-copilot/`
 | `copilot` | Auto (existing/default ID) | `Magic` |
 | `copilot-quick` | Quick response | `Chat` |
 | `copilot-deeper` | Think deeper | `Reasoning` |
-| `copilot-sol-quick` | SOL Quick response | `Gpt_5_6_Chat` |
-| `copilot-sol-think` | SOL Think deeper | `Gpt_5_6_Reasoning` |
 
 These aren't guarantees of a particular underlying model version. Availability and actual routing depend on Microsoft and your account.
 
